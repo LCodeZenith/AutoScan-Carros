@@ -1,0 +1,20 @@
+# Ambiente virtual e Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco local gerado na execução
+autoscan.db
+
+# Build / PyInstaller
+build/
+dist/
+*.spec
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
